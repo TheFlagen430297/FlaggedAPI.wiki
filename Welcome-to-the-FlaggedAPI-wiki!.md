@@ -11,7 +11,7 @@ _**So let's get started!**_
 
 ## Installation
 _**(Please note that the FlaggedAPI was intended for use with Node.JS. All coding references are for Node.JS or similar runtimes)**_
-### npm
+### npm _Recommended_
 You can install the code in **npm** with `npm i flaggedapi`
 
 The npm package can be found [**here**](https://www.npmjs.com/package/flaggedapi "npm page for FlaggedAPI")
