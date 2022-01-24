@@ -1,3 +1,4 @@
+**Welcome to the FlaggedAPI wiki!**
 ## Introduction
 **FlaggedAPI** is an API to connect with my services and also do kinda whatever I want it to do!
 But it is most useful for:
