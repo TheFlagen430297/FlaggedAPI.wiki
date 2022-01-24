@@ -18,4 +18,5 @@ You can install the code in **npm** with `npm i flaggedapi`
 The npm package can be found [**here**](https://www.npmjs.com/package/flaggedapi "npm page for FlaggedAPI")
 ### GitHub
 You can download the code and put it right in your project :)
-Just make sure to import it right XD _You should already know how to do that if you take this option_
+Just make sure to import it right XD
+_You should already know how to do that if you take this option_
