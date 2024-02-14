@@ -4,6 +4,7 @@
 But it is most useful for:
 - An Anit-Cusser
 - A cool console logging system
+- Console commands and control
 
 And yeah, that's all for right now. But as it develops I'm sure it will have a lot of things!
 BUT Just because it only has a few things doesn't mean that it isn't jammed packed with features :D
