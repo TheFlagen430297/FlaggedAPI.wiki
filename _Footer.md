@@ -1,1 +1,1 @@
-_Please note that this wiki is being worked on, for the lastest info please join the discord server at <https://theflagen430297.com/RD#Join>_
+_Please note that this wiki is being worked on, for the latest info please join the discord server at <https://discord.gg/b9ax4KJ>_
